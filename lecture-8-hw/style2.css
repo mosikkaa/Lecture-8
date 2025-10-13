@@ -37,6 +37,7 @@ input {
     border: 1px solid;
     border-radius: 6px;
     font-size: 14px;
+    box-sizing: border-box;
 }
 
 small {
@@ -58,3 +59,4 @@ button {
     cursor: pointer;
     transition: background 0.3s ease;
 }
+
