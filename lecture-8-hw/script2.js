@@ -62,5 +62,7 @@ form.addEventListener('submit', function(event){
 
     if(validName() && validEmail() && validPass() && checkPass()){
         form.reset();
+        window.location.href = 'index.html';
     }
+
 })
